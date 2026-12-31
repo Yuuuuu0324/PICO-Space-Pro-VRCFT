@@ -12,12 +12,12 @@ VRCFaceTracking module for PICO Space Pro eye and face tracking.
 
 1. On your PC, open PICO Connect settings and switch facial expression simulation to VRCFT Compatibility mode.
 2. Start VRCFaceTracking and open the Module Registry.
-3. Install **PICO Space Pro FT Module** from the registry, or manually install `PICO-Space-Pro-VRCFT-1.0.1-clean.zip` via the `+` / Install Module from .zip button.
+3. Install **PICO Space Pro FT Module** from the registry, or manually install `PICO-Space-Pro-VRCFT-1.0.1.zip` via the `+` / Install Module from .zip button.
 4. Restart VRCFaceTracking.
 
 ## Release Files
 
-- `PICO-Space-Pro-VRCFT-1.0.1-clean.zip` — package containing `VRCFTPicoModule.dll` and `module.json`
+- `PICO-Space-Pro-VRCFT-1.0.1.zip` — package containing `VRCFTPicoModule.dll` and `module.json`
 - `VRCFTPicoModule.dll` — module binary
 - `module.json` — module metadata
 
